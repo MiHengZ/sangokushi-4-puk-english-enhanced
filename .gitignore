@@ -1,0 +1,19 @@
+# Koei Tecmo files and files built from them: never published
+*.S4
+*.wmv
+dumps/
+San4WPK.exe
+San4WPK_EN.exe
+
+# Built files. Release packages go under GitHub Releases, not in the repo.
+*.exe
+*.dll
+*.dat
+*.zip
+release/
+
+# System / Python clutter
+__pycache__/
+*.pyc
+Thumbs.db
+desktop.ini

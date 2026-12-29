@@ -1,0 +1,1 @@
+i686-w64-mingw32-gcc -O3 -msse2 -std=gnu99 -Wall -Wno-incompatible-pointer-types -Wno-cast-function-type -Wno-misleading-indentation -Wno-unused-function -shared -static -s -o ddraw.dll ddraw.c ddraw.def -lgdi32 -luser32 -lwinmm -lole32 -lstrmiids -luuid -ldxguid -ladvapi32 -Wl,--enable-stdcall-fixup

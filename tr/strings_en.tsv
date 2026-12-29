@@ -1,0 +1,1431 @@
+# shared endings: the English sentence comes first, so only punctuation is left
+4E0E18	Is this all right?
+4E0E2C	?
+4E0E3C	?
+4E0E48	.
+4E0E54	.
+4E0E60	.
+4E0E6C	.
+4E0E78	.
+4E0E88	.
+4E0E94	.
+4E0EA0	.
+4E0EAC	.
+4E0EB8	.
+# buttons
+4E1184	Yes
+4E1188	No
+4E118C	OK
+4E1194	Cancel
+4E119C	OK
+4E11B0	Cancel
+4E11B8	Map
+4E11C0	Cancel
+4E11C8	OK
+# main menu
+4EDAEC	{_}{_}{_}{_}{_}{_}{_}Start a New Game{_}{_}{_}{_}{_}{_}{_}
+4EDB0C	{_}{_}{_}{_}{_}{_}{_}Load a Saved Game{_}{_}{_}{_}{_}{_}{_}
+4EDB2C	Create Officers
+4EDB4C	Duel Mode
+4EDB6C	Sound Mode
+# game options
+4ED840	Scenario
+4ED850	Ruler
+4ED870	Game Mode
+4ED880	Historical
+4ED88C	Fictional
+4ED898	Difficulty
+4ED8A8	Beginner
+4ED8B0	Advanced
+4ED8B8	Expert
+4ED8C0	Created Officers
+4ED8D0	Appear
+4ED8DC	Don't Appear
+4ED8E8	Watch Wars
+4ED8F8	Yes
+4ED900	No
+4ED908	Music
+4ED920	Off
+4ED928	Sound Effects
+4ED940	Off
+4ED948	Visual Effects
+4ED960	Off
+4ED968	Message Speed
+4EDB8C	None
+4EDB9C	Let the game begin!
+# ruler choice
+4EDA7C	Rulers chosen:
+4EDA9C	Cancel
+4EDAA4	Next
+4EDAAC	OK
+4EDAB4	Choose a new ruler.
+4EDACC	Unclaimed
+4ED98C	Make the child %s a retainer.
+4ED9A8	You can choose up to %s.
+4ED9C0	Chosen retainers:
+4ED9D0	\nNone
+4ED9D8	%s:
+4ED9E0	Choose a new ruler.
+4EDA08	Created
+4EDA14	Water Margin
+4EDA24	Nobunaga
+4EDA30	Which set do you want to use?
+4EDA48	%s can't be used\nin this scenario.
+4EDA6C	{N:New Ruler }%s
+# officer creation: opening window
+4EE944	Menu
+4EE94C	Save
+4EE954	OK
+4EE95C	New Ruler
+4EE968	Officer
+4EE974	Create
+4EE980	Change
+4EE98C	{ESC}B5Create Officers{ESC}B0
+4EE9A0	{ESC}B5Who{ESC}B0
+4EE9B0	{ESC}B5Action{ESC}B0
+4ED260	The %s limit is 8.
+4ED274	No %s has been created%s
+4ED28C	The %s limit is %d.
+4ED2A0	No %s has been created%s
+4ED2B8	Officer data has been added or changed.
+4ED2DC	The data will be saved.
+4ED218	The data file could not be opened.\nOfficers can't be created.
+4ED1D0	Stop creating\nthis officer.
+4ED1E8	Choose an officer%s
+4ED1F8	Stop changing\nthis officer.
+4ED05C	Stop creating\nthis ruler.
+4ED074	Stop changing\nthis ruler.
+4ED1C8	Everything is set.
+4ED210	Everything is set.
+4ED054	Everything is set.
+4ED08C	Everything is set.
+4ED01C	All done.
+4ED198	All done.
+4ED1B0	All done.
+4ED65C	All done.
+4ED664	All done.
+# officer creation: form
+4EE0A4	Chosen
+4EE0AC	Back
+4EE0B4	Next
+4EE0BC	Cancel
+4ECCF4	You can't create another\n%s %s.
+4ECD30	Name
+4ECD38	Born
+4ECD40	Age
+4ECD48	Gender
+4ECD50	Stats
+4ECD58	Face
+4ECD60	Kin
+4ECD68	Cancel
+4ECD70	{_}Ruler
+4ECD7C	{_}Officer
+4ECD88	{_}Male
+4ECD90	{_}Female
+4ECD98	ruler
+4ECDA0	officer
+4ECDFC	Parent: %s
+4ECE08	None
+4ECE1C	None
+4ECE30	Child: %s
+4ECE3C	Child: %s etc.
+4ECE48	Leadership\nWar\nIntelligence\nPolitics\nCharisma
+4ECE78	%2d
+4ECE80	{M}%d %d
+4ECE8C	{_}{_}Bonus
+4ECEB8	Leadership{T9}%3d\nWar{T9}%3d\nIntelligence{T9}%3d\nPolitics{T9}%3d\nCharisma{T9}%3d
+4ECF10	Choose a new officer.
+4ECF2C	The gender can't be changed.
+4ECF44	Choose the\ngender%s
+4ECF54	Enter the month\nof birth%s
+4ECF64	Enter the day\nof birth%s
+4ECF74	Enter the given name%s
+4ECF90	Enter the family name%s
+4ECFA0	All family ties of %s\nwill be removed.
+4ECFC4	Choose a face%s
+4ECFE4	Leadership
+4ECFEC	Strength
+4ECFF4	Intelligence
+4ECFFC	Politics
+4ED004	Charisma
+4ED00C	Set the stats:%s
+4ED024	Enter the age%s
+4ED038	No relatives have\nbeen set yet%s
+4ED094	Too many relatives:\nno new tie can be added%s
+4ED0BC	Parent and child can't be\nchosen at the same time.
+4ED0DC	The ages don't fit:\nthis tie can't be added%s
+4ED108	Set a parent or child?
+4ED120	No %s has been created%s
+4ED134	There is no %s to be a parent%s
+4ED150	Choose a face%s
+4ED170	Leadership
+4ED178	Strength
+4ED180	Intelligence
+4ED188	Politics
+4ED190	Charisma
+4ED1A0	Set the stats:%s
+4ED1B8	Enter the age%s
+4ED5FC	Back
+4ED604	Space
+4ED60C	Exit
+4ED614	OK
+# the same everywhere
+=決定	OK
+=中止	Cancel
+=確認	OK
+=次頁	Next
+=前頁	Back
+=Ｏ  Ｎ	On
+=ＯＦＦ	Off
+=地図	Map
+# lists of officers, cities and rulers
+4E84F0	Close
+4E84F8	Cancel
+4E8500	Map
+4E8508	OK
+# save slots
+4EB1E4	%s
+4EB3AC	Save to which slot?
+4EB3B8	Load which game?
+4EB3C4	Save here.
+4EB38C	%3d {M}%d{T10}Scenario %s{T22}%s{T31}
+4EB3D0	No game is saved here%s
+4EB374	The game has been saved.
+4EB424	The file could not be created.
+4EB448	The save file could not be created.
+4EB470	The file could not be created.
+# window messages
+4F28D8	RTK IV with Power Up Kit: Error
+4F28FC	Quit RTK IV
+4F2914	Quit the game?
+4F2954	No mouse is installed.
+4F297C	A display of 640x480 or more is needed.
+# date box, choosing a city
+4EAC00	%3d
+4EAC08	{M}%d 
+4E18F4	Which city will you command%s
+# words in the lists: status, task, action, provinces, rule
+4E17B4	Ruler
+4E17BC	General
+4E17C4	Strategist
+4E17CC	Attendant
+4E17D4	Officer
+4E17DC	Free
+4E17E4	Undiscovered
+4E17EC	Dead
+4E17F4	Standby
+4E17FC	Prefect
+4E1804	Captive
+4E180C	Emperor
+4E1814	Farming
+4E181C	Flood Ctrl
+4E1824	Commerce
+4E182C	Tech
+4E1834	Diplomacy
+4E183C	Info
+4E1844	Recruit
+4E184C	Build
+4E1854	Subvert
+4E185C	Incite
+4E1864	Rumor
+4E186C	Arson
+4E1874	Espionage
+4E187C	Infantry
+4E1884	Cavalry
+4E188C	Archers
+4E1894	Naval
+4E189C	Fire
+4E18A4	Rockslide
+4E18AC	Infight
+4E18B4	Weather
+4E18BC	Wind
+4E18C4	Confuse
+4E18CC	Chain
+4E18D4	Lightning
+4E18DC	Repair
+4E18E4	Jeer
+4E18EC	False Report
+4E7F78	You
+4E7F88	Ji
+4E7F90	Qing
+4E7F98	Xu
+4E7FA8	Yu
+4E7FB0	Yang
+4E7FB8	Sili
+4E7FC0	Yong
+4E7FC8	Liang
+4E7FD0	Northern Jing
+4E7FD8	Southern Jing
+4E7FE0	Yi
+4E852C	Yes
+4E8540	%d mo
+4E854C	%d yr
+4E8558	%d yr %d mo
+4E858C	At War
+4E8594	Direct
+4E859C	Production
+4E85A4	Military
+4E85D0	Search
+4E85D8	Spy
+4E85E0	Build
+4E85E8	Train
+4E8618	At War
+4E8624	%s %d mo
+4E8630	Ready
+4E8634	Done
+# info map, city and officer windows
+4E84B8	Cancel
+4E84C0	Officers
+4E84C8	Officers
+4E84D0	Cancel
+4E84D8	Officers
+4E84E0	Items
+4E8650	Unclaimed
+4E8668	Close
+4E8670	List
+4E8678	OK
+4E8680	Close
+4E8688	Cancel
+4E86A4	Close
+4E86AC	Events
+4E86B4	Cities
+4E86BC	Officers
+4E86C4	Rulers
+4E8150	Event
+4E8158	Locusts
+4E8160	Plague
+4E8168	Flood
+4E8170	Typhoon
+4E8178	Good Harvest
+4E8180	Poor Harvest
+4ECBB4	Who do you want to see?
+4E11E0	Which city do you want to see?
+4E11F8	Who do you want to see?
+4E1208	Which do you want to see?
+4EDC10	Which item do you want to see?
+# strategy map: battle deployment prompts
+4E4300	Lord %1$s,\nwhich unit will you give orders to%2$s
+4E4344	You do not have enough gold.
+4E4358	All orders will end here.\n%s
+4E4374	Which unit do you want\nto know about?
+4E4390	Which unit do you want\nto delegate%s
+4E43A4	The pitfalls are expected\nto be around here.
+4E43C4	No more units can be deployed%s
+4E43D4	There is no room left to deploy%s
+4E43E8	No officers are able to deploy%s
+# the ruler's commands (order of the pieces is changed with %n$; L = small first letter)
+4E8E08	Lord %1$s,\nwill you take this officer into your service%2$s
+4E8E20	Lord %1$s, your planted agent\n%2$s
+4E8E48	{_}has returned.
+4E8E58	Lord %1$s, the alliance with\n%2$s has run out.
+4E8E98	Lord %1$s, %3$s, planted\nin %2$s, has sent word about the city.
+4E8EF4	Lord %1$s, %3$s,\nwho served %2$s, has become a free officer%4$s
+4E8F14	Choose the successor of %s.
+4E8F30	Emperor
+4E8F38	the new ruler
+4E8F40	%1$s carries on his will\nand becomes %2$s%3$s
+4E8F5C	The renowned %s has met his end...
+4E8F84	The house of %s\nhas vanished from history.
+4E8FA8	Who will be the next Prefect of %1$s%2$s
+4E8FC0	Lord %1$s, a courier brings sad news%2$s\n%5$s, %4$s of %3$s, has died.
+4E8FF8	%2$s takes over as Prefect of %1$s.
+4E9020	%2$s has rebelled in %1$s%3$s
+4E9038	There seems to be infighting in %s.
+4E9054	The rebellion has failed. %1$s\nand the other rebels have fled%2$s
+4E9070	Lord %1$s, the rebels under %2$s\nhave won, and %3$s has broken away from us%4$s
+4E90A4	A rebellion broke out in %2$s, held by %1$s.\n%3$s is now an independent ruler%4$s
+4E90D8	Lord %1$s, anger at your rule has boiled over\nin %2$s, and the people have risen up%3$s
+4E910C	Lord %1$s, it seems that\n%2$s has fallen ill.
+4E912C	Lord %s has fallen ill.
+4E9144	Lord %1$s, a plague has broken out in %2$s%3$s\nPeople and soldiers are falling ill one by one%4$s
+4E917C	The plague is spreading to the cities nearby.
+4E91A0	A deadly plague is raging across the land.
+4E91C4	A plague seems to have broken out in %s.
+4E91EC	Lord %1$s, a great swarm of locusts\nis laying waste to the land around %2$s.
+4E9230	The locusts are moving on to the next cities,\nand the damage is still growing.
+4E9274	A great swarm of locusts has come out of nowhere.\nThe people around %s are in a panic.
+4E92B8	Locusts have appeared across the land and are\nravaging one city after another.
+4E92FC	A typhoon has struck this summer.\nThese cities in its path have suffered damage:\n
+4E933C	Lord %s, the typhoon has done great\ndamage to our cities and our people.
+4E93BC	The %1$s has flooded%2$s\nThese cities have suffered great damage:\n
+4E93F8	Fine weather all year has brought a rich harvest.\nThese cities are bustling with joy%s\n
+4E9444	With the strangest weather in years, the autumn\nharvest seems to have failed in these cities:\n
+4E9498	Lord %1$s, drawn by your good name,\n%3$d00 volunteers have joined us in %2$s.
+4E94D0	The good rule of %1$s is widely praised.\nVolunteers are said to be gathering in %2$s.
+4E950C	Lord %1$s, %2$s is short of food.\nThe stipends could not be paid.
+4E9538	Officer
+4E9540	Free Officer
+4E954C	Choose the Prefect of %s
+4E955C	%s.
+4E9678	Lord %1$s, %2$s is short of gold.\nThe stipends could not be paid.
+4E96A4	Lord %1$s, %2$s has come of age\nand joined our ranks in %3$s.
+4EAC34	
+4EAC38	
+4EAC7C	all your cities
+4EAC90	Which city's officer
+4EAC9C	Who
+4EACA0	
+4EACA4	{_}from
+4EACAC	Really
+4EAD3C	{_} Military {_}
+4EAD48	{_}Production{_}
+4EAD54	Direct Rule
+4EAD5C	Delegated
+4EAD64	Strategist
+4EAD6C	Attendant
+4EAD74	General
+4EAD7C	Prefect
+4EAD84	In Charge
+4EAD8C	Relieve
+4EAD94	Dismiss
+4EAD9C	Confiscate
+4EADA4	Delegate %1$s with this focus: %2$s.
+4EADB8	Choose what the delegate should focus on.
+4EADD4	Return %1$s to your direct rule.
+4EADE8	Which city?
+4EADFC	A city at war cannot be delegated%2$s
+4EAE10	return it to your direct rule
+4EAE1C	delegate it
+4EAE24	It is now set to: %1$s\nDo you want to %2$s%3$s
+4EAE38	Delegate %1$s with this focus: %2$s.
+4EAE74	You have no other cities%s
+4EAE80	What do you want to do?
+4EAE8C	Which one do you want to replace%s
+4EAE9C	There are no officers fit to be in charge of %s.
+4EAEBC	Who do you want in charge of %3$s%4$s
+4EAECC	Put %1$s in charge of %3$s%4$s
+4EAEDC	No officer can become %1$s%2$s
+4EAEF0	Who do you want to appoint as %3$s%4$s
+4EAF00	Your capital cannot have a Prefect%s
+4EAF14	%1$s already holds the post of %2$s%3$s
+4EAF2C	Appoint %1$s as %2$s%3$s
+4EAF50	Strategist
+4EAF58	Attendant
+4EAF60	General
+4EAF68	Prefect
+4EAF70	In Charge
+4EAF78	Officers of which city?
+4EAF90	Which post do you want to fill%s
+4EAFAC	Which general do you want to name%s
+4EAFC0	"%s General"{_}
+4EAFD0	,{_}
+4EAFD4	%2$s is back\nfrom his secret mission in %1$s.
+4EAFFC	The loyalty of %s has dropped.
+4EB018	%3$s%2$s an officer of which city%4$s
+4EB024	There is no officer to %1$L%2$s
+4EB038	%3$s%2$s which officer%4$s
+4EB044	Really %4$L%2$s %1$s%5$s
+4EB050	A Prefect cannot be dismissed.
+4EB068	%1$s\nhas become a free officer%2$s
+4EB07C	Which item do you want to take%s
+4EB094	The loyalty of %s has dropped.
+4EB0B0	What do you want to do?
+4EB0BC	You cannot wander off and\nabandon your officers in battle.
+4EB0F0	Really leave everything behind and wander%s
+4EB100	%s has set out to wander the land.
+# System
+4EB208	Other Wars
+4EB214	Watch
+4EB21C	Skip
+4EB224	Music
+4EB240	Sound
+4EB25C	Effects
+4EB278	Text Time
+4EB298	This cannot be changed while\na city is in a prolonged battle.
+4EB2D0	Thank you for playing.
+4EB2E4	Quit Game
+4EB2F8	Return to Main Menu
+4EB30C	Watch how things turn out
+4EB320	Only I will leave
+4EB330	The computer takes over all rulers.
+4EB354	The computer takes over for %s.
+# domestic investment
+4EB530	Domestic: %s
+4EB55C	You do not have enough gold.
+4EB56C	Change the funds\nfor %1$L%2$s
+4EB580	How much do you want to\ninvest in %1$L%2$s
+4EB594	No officer can be put in charge%s
+4EB5AC	Choose the officer to put in charge.
+4EB5C4	The changes will be lost.{_}
+4EB6FC	Your Majesty, %1$s\nhas come to see you.
+4EB720	Lord %1$s, %2$s\nhas come to see you.
+4EB79C	%1$s united all of China in %2$d.
+# invasions by tribes
+4DA174	The %1$s have %2$swithdrawn.\n
+4DA194	There seems to have been %sdamage.
+4DA1B0	%1$s seems to have taken\nterrible damage from the %2$s.
+4DA1D8	quickly 
+4DA1E0	plundered without mercy and 
+4DA1F4	no 
+4DA200	no great 
+4DA210	Drive them back%s
+4DA218	 did not march out.
+4DA230	%1$s%2$s
+4DA240	Lord %1$s, the %3$s\nhave invaded %2$s.
+4DA264	As promised, the %1$s\nhave attacked %2$s.
+4DA28C	The %1$s\nseem to have attacked %2$s.
+4DA2AC	The damage is severe.
+4DA2BC	The %1$s are strong.\nOur army has taken heavy losses.
+4DA2E8	We have driven back the %1$s%2$s
+4DA2FC	%1$s seems to have\ndriven back the %2$s.
+# news from the other rulers
+4E0618	%1$s and %2$s seem to have formed an alliance.
+4E0808	%1$s refused to send reinforcements to %2$s.
+4E082C	%1$s sent reinforcements from %2$s to %3$s.
+4E0850	The army of %1$s marched from %2$s to %3$s.
+4E0EC4	%1$s, who served us, has become a free officer%2$s
+4E1660	Nanman
+# goods and weapons
+4E16C8	Gold
+4E16D0	Food
+4E16D8	Crossbows
+4E16E0	Str. Xbows
+4E16E8	Rep. Xbows
+4E16F0	Horses
+4E16F8	Catapults
+4E1700	Rams
+4E1708	Item
+4E1710	Gold
+4E1718	Food
+4E1720	Troops
+4E1728	Crossbows
+4E1730	Str. Xbows
+4E1738	Horses
+4E1740	Rep. Xbows
+4E1748	Catapults
+4E1750	Rams
+4E1758	Crossbows
+4E175C	Str. Xbows
+4E1764	Rep. Xbows
+4E176C	Rams
+4E1774	Catapults
+4E177C	Infantry
+4E1784	Cavalry
+4E178C	Crossbowmen
+4E1794	Str. Xbowmen
+4E179C	Rep. Xbowmen
+4E17A4	Rams
+4E17AC	Catapults
+4E1910	Which ruler will you play%s
+# choosing officers for a task
+4E1A10	Transport
+4E1A1C	Building weapons
+4E1A28	Spying
+4E1A30	Searching
+4E1A3C	Recruiting
+4E1A48	Giving alms
+4E1A54	Diplomacy
+4E1A5C	Subverting officers
+4E1A68	Inciting revolts
+4E1A74	Spreading rumors
+4E1A80	Arson
+4E1A8C	Espionage
+4E1A98	?\nPlease leave that to me.
+4E1AB8	Please wait. Rather than 
+4E1AD0	,\nlet me take care of this.
+4E1AF0	%s, 
+4E1AF8	No officer has this skill: %s
+4E1B0C	No officer is able to do this
+4E1B18	
+4E1B20	Gold per officer
+4E1B30	%1$s: how much do\nyou want to %2$s?
+4E1B48	For how many months%s
+4E1B60	That area is already being searched.
+4E1B7C	A spy is already at work there%s
+4E1BA0	(Spy sent)
+4E1BAC	(Searching)
+4E1BB8	Where do you want to send the spy?
+4E1BD8	Which area should be searched%s
+4E1BEC	{_}{_}{_}{_}{_}{_}Towards %s\n\n
+4E1C04	\n\n
+4E1C14	, instead of an officer\n
+4E1C28	 has been found.
+4E1C3C	Who should do it?
+4E1C54	Leave it to %s?
+4E1C68	Politics
+4E1C70	Leadership
+4E1C78	The %2$s of %1$s has improved.
+4E1C90	%1$s has learned a skill: %2$s.
+4E1CD4	Please insert the game's CD-ROM, then press the Retry button.
+# officer editor
+4E224C	Normal
+4E2254	Tile 1
+4E225C	Tile 2
+4E2264	Pen 1
+4E226C	Pen 2
+4E2274	Pen 3
+4E227C	Pen 4
+4E2284	Pen 5
+4E228C	x4
+4E2294	x8
+4E229C	Draw
+4E22A4	Undo
+4E23C4	Officer Editor
+4E23E0	Enter the new value:\n%s
+4E23F4	Choose the portrait to swap with.
+4E2454	There are no troops.
+4E2464	Enter the new value:\n%s
+4E2480	Officer Data
+4E248C	City Data
+4E2498	Which data?
+4E24B0	Which officer?
+4E24C4	Which city?
+4E22AC	Leadership
+4E22B4	Strength
+4E22BC	Politics
+4E22C4	Intelligence
+4E22CC	Charisma
+4E22D4	Loyalty
+4E22DC	Compatibility
+4E22E4	Ambition
+4E22EC	Bravery
+4E22F4	Lifespan
+4E2304	Population
+4E230C	Gold
+4E2310	Food
+4E2318	Loyalty
+4E2320	Troops
+4E2328	Farming
+4E2330	Flood Control
+4E2338	Commerce
+4E2340	Technology
+4E2348	Training
+4E2350	Morale
+4E2358	Crossbows
+4E2360	Strong Xbows
+4E2368	Repeat Xbows
+4E2370	Horses
+4E2378	Rams
+4E2380	Catapults
+4E2424	Ruler {T8}%s{T24}Strategist {T36}%s
+4E243C	Prefect {T8}%s{T24}Attendant {T36}%s
+# council, diplomacy between others
+4E26C8	Alliance
+4E26D0	Joint Attack
+4E26E0	Gift
+4E26E8	Demand Surrender
+4E26F4	Exchange Captives
+4E2700	Request Invasion
+4E270C	Aid
+4E27F8	Terms
+4E2800	Answer
+4E285C	Error
+4E2864	The resolution of the display has changed.\nThe window cannot return to its size until\nthe old resolution is set again.
+4E28E8	%s's Turn
+# battle
+4E2944	 was wounded.
+4E2964	%1$s challenges %2$s\nto a duel!\nAccept%3$s
+4E2994	 has accepted\nwithout your order.
+4E29EC	%1$s has been wounded%2$s
+4E2A04	In that charge, %1$s%2$s
+4E2A24	 was hit by an arrow: 
+4E2A38	wounded
+4E2A40	badly wounded
+4E2A5C	Who will issue\nthe challenge?
+4E2A7C	Who will accept\nthe duel?
+4E2A98	%1$s accepts%2$s
+4E2AAC	The gate is open.
+4E2AE0	Which unit?
+4E2AF4	Attack%s
+4E2AFC	has changed sides
+4E2B0C	%1$s %2$s!
+4E2B18	The gate will be repaired%s
+4E2B2C	The gate's defense is now %1$d%2$s
+4E2B40	The repair of the gate has failed%s
+4E2B5C	Lord %1$s,\nthere is no city to retreat to%2$s
+4E2BB4	Lord %1$s,\n%2$s has been wounded%3$s
+4E2BE4	%1$s, our planted agent, %2$s
+4E2BF8	As promised, %1$s %2$s
+4E2C08	%1$s listened to us and\n%2$s
+4E2C20	Who should change sides?
+4E2C38	The promise was broken! %s has betrayed us and did not change sides.
+4E2C74	%s is a loyal officer.
+4E2C88	%s would not\nlisten to us.
+4E2CBC	That unit cannot be made to change sides%s
+4E2CDC	That unit will not change sides%s
+4E2CF4	They will not change sides in a place like this%s
+4E2D10	They will not change sides as things stand%s
+4E2D34	The morale of %1$s's army has dropped%2$s
+4E2D4C	The morale of %1$s's army has risen%2$s\nIt seems to have had the opposite effect.
+4E33D4	Bailang
+4E33DC	Mt. Qi
+4E33E4	Xisai
+4E33EC	Mt. Dingjun
+4E33F4	Yijing
+4E33FC	Jieqiao
+4E3404	Guandu
+4E340C	Dingtao
+4E3414	Wuzhang
+4E341C	Jieting
+4E3424	Didao
+4E342C	Huaiyin
+4E3434	Changban
+4E343C	Hefei
+4E344C	Huarong
+4E3454	Wulin
+4E345C	Bowang
+4E3464	Tanxi
+4E346C	Yiling
+4E3474	Ruxu
+4E347C	Red Cliffs
+4E3484	Hulao Gate
+4E348C	Hangu Pass
+4E3494	Wu Pass
+4E349C	Hu Pass
+4E34A4	Yangping
+4E34AC	Mianzhu
+4E34B4	Jiange
+4E35D8	The army of %1$s has arrived%2$s
+4E35F4	The morale of the %1$s troops is dropping%2$s
+4E3614	defending
+4E361C	attacking
+4E3628	Soldiers are deserting from %1$s's army%2$s
+4E3690	Leadership
+4E3698	Strength
+4E369C	Intelligence
+4E36A0	Infantry
+4E36A8	Archers
+4E36B0	Cavalry
+4E36B8	Naval Battle
+4E36C0	Rockslide
+4E36C8	Friendly Fire
+4E36D4	Change Weather
+4E36E0	Change Wind
+4E36EC	Confuse
+4E36F4	Chain Ships
+4E36FC	Fire Attack
+4E3704	Lightning
+4E370C	Repair
+4E3714	Jeer
+4E371C	False Report
+4E3724	The %2$s of %1$s has improved.
+4E373C	%1$s has learned a skill: %2$s.
+4E3E30	 area
+4E418C	Which unit will be\nin charge of the food?
+4E41B0	Do you want to dig pitfalls?
+4E41C8	Do you want to lay out brushwood?
+4E4200	Place the unit\nof %1$s%2$s
+4E4218	The army of %s has brought\nthe battle to the castle.
+4E4240	Lord %1$s,\nrearrange your units%2$s
+4E4258	Where do you want it?\nLeft: %s
+4E4278	Where do you want to set it?
+4E4290	The unit of %1$s is delegated.\nTake it back%2$s
+4E42B4	The unit of %1$s will be delegated.\n%2$s
+4E42CC	All units will be delegated for good.\n%s
+4E4410	Lord %1$s, %2$s%3$s
+4E441C	:\nwhat are your orders?
+4E4430	's 
+4E4434	ruler 
+4E443C	has been defeated!
+4E4444	has been defeated.
+4E4450	army has been wiped out!
+4E445C	army has been wiped out.
+4E4468	army has retreated.
+4E4474	gate has been opened.
+4E4488	army has surrendered.
+4E4494	army has lost\nthe decisive battle.
+4E44AC	
+4E44C0	Lord %s,\nwhat do you want to do?
+4E44DC	Fight
+4E44E4	Retreat
+4E4538	{ESC}CFThe battle goes on into next month
+4E4578	Lord %1$s,\nhow many matches will it be?
+4E4590	Lord %1$s, how will you\nfight the decisive battle?
+4E45B4	The decisive battle will be fought here%s
+4E45C8	One Match
+4E45D4	Best of Three
+4E45E0	Best of Five
+4E45EC	First
+4E45F4	Second
+4E45FC	Third
+4E4604	Fourth
+4E460C	Fifth
+4E461C	Duels
+4E4624	Troops
+4E462C	%1$s: %2$s
+4E4638	Who will be %1$L%2$s
+4E4648	Champion
+4E4650	Champion: %s
+4E4668	Final
+4E46B0	Into the castle!
+4E46CC	We have no chance of winning.\nLet us retreat.
+4E46F0	There is no way out.\nThen I have no choice\nbut to help you!
+4E472C	Lord %1$s, the gate is open%2$s\nWhat do you want to do?
+4E4754	Fight
+4E475C	Retreat
+# wandering rulers
+4E4778	Where do you want to go%s
+4E4788	%1$s is in a prolonged battle.\nYou cannot move%2$s
+4E47B0	To %s.
+4E47B8	%s is in a prolonged battle.\nWe can only wait until it is over.
+4E4800	Fight them
+4E4808	Gold and Food
+4E4814	Lord %1$s, %2$s stand in our way!
+4E4834	Lord %1$s, %2$s have attacked us on the way!
+4E4854	Yellow Turban remnants
+4E4864	bandits
+4E486C	We could not drive them back.\nLet us give up and turn around.
+4E48A0	%1$s: driven back,\nbut our army has taken some damage.
+4E48CC	%1$s: driven back.\nThey fled and left this behind: %3$s.
+4E48F4	%1$s: driven back.\nThey surrendered and brought us this: %3$s.
+4E491C	died
+4E4924	was wounded
+4E492C	, %1$s %2$s%3$s
+4E493C	We caught %1$s, the leader of the bandits.\nRecruit this officer%2$s
+4E4968	Lord %1$s, %2$s was captured\nby the men of %3$s%4$s
+4E4998	Recruit
+4E49A4	Set Free
+4E49B0	Imprison
+4E49BC	Lord %1$s, we have captured %2$s,\nwho was wandering in our land.
+4E49E8	No officer can be recruited%s
+4E49FC	Who do you want to recruit%s
+4E4A08	Recruit %s.
+4E4A10	Visit the castle of %s\nand ask for aid?
+4E4A34	%1$s is ruled by %2$s%3$s\nYou cannot raise your banner here%4$s
+4E4A5C	Raise your banner in %1$s%2$s
+4E4A6C	%1$s has raised an army in %2$s%3$s
+# forming an army
+4E4B14	Who will be the commander-in-chief%s
+4E4B3C	Up to %u officers can go.
+4E4B54	The Prefect always joins the battle.
+4E4B6C	Choose the officers%s
+4E4B7C	The Prefect cannot be a deputy%s
+4E4B8C	Enter the number of troops%s
+4E4B9C	Enter the number\nof troops%s
+4E4BC0	King Mulu
+4E4C38	The captured officers will escape.
+4E4C58	These are the units.
+4E4C6C	Which unit will take\nthe siege weapons?
+4E4C90	Which one should they take?
+4E4CB4	Which unit is the target?
+4E4CD0	Where should the rocks fall%s
+4E4CE0	Where do you want to set the fire?
+4E4D08	Lightning has badly wounded %1$s%2$s
+4E4F24	The news of an attack by the tribes\nwas a trick of the enemy!
+4E4FA4	%1$s has been wounded%2$s
+4E4FB4	%1$s has been badly wounded%2$s
+4E4FFC	Sunny
+4E5000	Cloudy
+4E5004	Overcast
+4E500C	Rain
+4E5010	Heavy Rain
+4E5018	What should the weather be%s
+4E5028	North
+4E502C	Northeast
+4E5034	Southeast
+4E503C	South
+4E5040	Southwest
+4E5048	Northwest
+4E5050	Calm
+4E5058	Where should the wind blow%s
+4E5068	That unit has already\nfallen for this scheme.
+4E5090	The food of %1$s's army\nhas burned%2$s
+4E50AC	Lightning will be called down\n%s
+4E50C0	No scheme can be\nused right now%s
+4E50D8	%1$s cannot retreat%2$s
+4E50EC	Where should the unit\nof %1$s retreat%2$s
+4E5104	There is no city to retreat to%s
+4E5120	Should the unit of %1$s\nretreat into the castle%2$s
+4E5138	Lord %1$s, should all units\nretreat into the castle%2$s
+4E5158	The unit of %s was pursued\nand lost %d men.
+4E5188	We pursued the unit of %s\nand killed %d men.
+4E51B8	Where should the unit\nof %1$s retreat%2$s
+4E51D0	Lord %1$s,\nshould the whole army retreat%2$s
+4E51E8	Which retreat do you want?
+4E5200	Which city should the officers\non standby retreat to%s
+4E5220	The captured officers will be moved to %s.
+4E5240	Which city should the captured\nofficers be moved to%s
+4E5264	Into the Castle
+4E526C	Next City
+4E5280	Whole Army
+4E528C	Officers on Standby
+4E529C	Which officer should retreat%s
+4E52B0	There are no officers on standby%s
+4E52D0	Talks with %s?\nPlease leave them to me.
+4E52F8	Make %1$s\nyour envoy%2$s
+4E530C	Who will be the envoy%s
+4E535C	The captured officers will be moved to %s.
+4E5398	Lord %1$s, which city should\nthe whole army retreat to%2$s
+4E53BC	We can still retreat.\nThere is no need to surrender%s
+4E53D4	Surrender%s
+4E53E8	Demand Surrender
+4E53F4	Yield Castle
+4E53FC	Peace Talks
+4E540C	Will you yield the castle%s
+4E541C	They offer to yield the castle.\nDo you accept?
+4E5440	They offer peace.\nDo you accept?
+4E5460	How much gold\nwill you pay?
+4E547C	How much food\nwill you pay?
+4E5498	A truce is not possible\nright now%s
+4E54CC	Who will be the commander-in-chief%s
+4E54DC	 has been captured by us.
+4E54EC	 has been captured.
+4E550C	We have taken the food\nof %s's army!
+4E5528	%s's army\nhas taken our food!
+4E5548	The unit of %1$s retreats\ninto the castle%2$s
+4E5568	%1$s\nhas died%2$s
+4E55FC	Who will be the commander%s
+# duel mode
+4E77E4	Winner
+4E77EC	Individual Duel
+4E77FC	Do you want to stop the tournament?
+4E781C	Which officers will take part?
+4E7838	Duel Tournament (%s)
+4E7858	Individual
+4E7860	Team
+4E7888	vs.
+4E789C	Which officers will fight?
+4E78D8	Round 1
+4E78E0	Round 2
+4E78E8	Semifinal
+4E78F0	Final
+4E78F8	Team %s
+4E7900	Team %s
+4E7918	vs.
+4E791C	Round 1
+4E7924	Semifinal
+4E792C	Final
+4E7934	Team Match: %s
+4E7954	Individual
+4E795C	Team Match
+4E7970	Use the Water Margin officers
+4E7988	Use the Nobunaga officers
+4E799C	Do not use them
+4E79A8	Choose the match
+4E79C0	Individual Match
+4E79C8	Tournament
+4E79E4	Start
+4E79EC	Auto
+4E7A1C	Set Up the Teams
+4E7A30	Team %s
+# rivers
+4E9624	upper Yellow River
+4E962C	lower Yellow River
+4E9634	upper Yangzi
+4E963C	middle Yangzi
+4E9644	lower Yangzi
+4E964C	Huai River
+4E9660	Liao and Ru Rivers
+# sages
+4EAA54	Hua Tuo
+4EAA5C	Sima Hui
+4EAA64	Xu Zijiang
+4EAA6C	Gan Ji
+4EAA74	Zuo Ci
+4EAA7C	Guan Lu
+4EAA84	Pujing
+4EAA8C	Ma Jun
+4EB4F8	General
+4EB648	{_}{_}Emperor{_}{_}
+4EB654	{_}{_}Ruler{_}{_}
+4EB660	Strategist
+4EB66C	Attendant
+4EB678	{_}General{_}
+4EB684	Officer
+4EB76C	Hua Tuo
+4EB774	Gan Ji
+4EB77C	Zuo Ci
+4EB784	Pujing
+# speakers in the events
+4EC080	Soldier
+4EC088	Spy
+4EC090	Sima Hui
+4EC098	Sima Hui
+4EC0A0	Servant Boy
+4EC0A8	Master Wolong
+4EC0B4	Diaochan
+4EC0BC	Diaochan
+4EC0C4	Diaochan
+4EC0CC	Diaochan
+4EC0D4	Diaochan
+4EC0DC	Diaochan
+4EC0E4	Diaochan
+4EC0EC	Li Jue
+4EC0F4	Jia Xu
+4EC0FC	Emperor Xian
+4EC104	Soldier
+4EC110	Shen Pei
+4EC118	Feng Ji
+4EC120	Xin Ping
+4EC128	Yuan Tan
+4EC130	Guo Tu
+4EC138	Cai Mao
+4EC140	Zhang Yun
+4EC158	Zhang Yun
+4EC160	Cai Mao
+4EC168	Cao Zhang
+4EC170	Cao Pi
+4EC178	Cao Xiong
+4EC180	Cao Zhi
+4EC188	Cao Pi
+4EC190	Cao Xiong
+4EC198	Cao Zhi
+4EC1A0	Cao Zhang
+4EC1A8	Cao Pi
+4EC1B0	Soldier
+4EC1B8	Soldier
+4EC1F0	Emperor Xian
+4EC1F8	Soldier
+4EC200	Emperor Xian
+4EC208	Emperor Xian
+4EC210	Soldier
+4EC218	Soldier
+4EC220	Envoy
+4EC228	Envoy
+4EC230	Emperor Xian
+4EC238	{ESC}CAThe battle at %s goes on
+4EC324	Choose the size of the picture.
+4EC344	There is not enough memory to change the size of the picture. Close some other programs and try again.
+4EC3BC	There is not enough memory to run the game. Close some other programs and try again.
+4EC420	Loading...
+# after a battle
+4EDBC4	
+4EDBCC	 won the battle.
+4EDBD8	 lost the battle.
+4EDBE8	
+4EDBF0	%s was carrying an item!
+4EDC38	Recruit
+4EDC44	Set Free
+4EDC50	Imprison
+4EDC5C	Behead
+4EDC68	%1$s was set free and now wanders the land%2$s
+4EDC84	%s was set free.
+4EDCA4	Recruit
+4EDCB0	Set Free
+4EDCBC	Behead
+4EDCD8	We thanked %1$s's army for the help with\n%2$u gold and %3$u food.
+4EDD10	%1$s thanks us for the help with\n%2$u gold and %3$u food.
+4EDD48	We cannot pay %1$s's army what we promised for\nthe help. We gave them %2$u percent of the capital's wealth%3$s
+4EDD98	%s could not pay the thanks promised to us\nand gave us something else.
+4EDDE0	We thanked %s's army for the help with:\n
+4EDDFC	%s thanks us for the help with:\n
+4EDE18	Food
+4EDE20	Gold
+4EDE24	Crossbows
+4EDE28	Strong Crossbows
+4EDE30	Repeating Crossbows
+4EDE38	Catapults
+4EDE40	Rams
+4EDE48	Horses
+4EDE50	.
+4EDE64	.
+# council
+4EDEDC	alliance
+4EDEE4	war
+4EDEEC	We cannot throw away advice that\nhas already been accepted.
+4EDF1C	End Council
+4EDF34	{M}%2$d %1$d{_}{_}{_}Adviser: %3$s
+4EDF4C	Council on %2$s with %1$s
+4EDF68	Let me hear what you think\nabout this 
+4EDF70	.
+4EDF94	\nWill you hear me out?
+4EDFB8	Accept the advice
+4EDFC8	Refuse the advice
+4EDFD8	Hold a council
+4EDFE8	What do you want to do%s
+4EDFF8	: we will enter talks for an alliance.
+4EE014	 will be our target.
+4EE024	Which city will attack?
+4EE040	take along
+4EE04C	take along
+4EE058	take along
+4EE064	take along
+4EE9EC	, a man called %2$s has come\nto %1$s%3$s\nWill you see him?
+# city: what is going on
+4EEC20	Farming
+4EEC2C	Flood Control
+4EEC34	Commerce
+4EEC3C	Technology
+4EEC48	Training
+4EEC50	Building
+4EEC5C	Troops
+4EEC64	In charge: 
+4EEC70	%d mo. left
+4EEC7C	Building %s
+4EEC88	Funds left: %u
+4EEC9C	%1$s%2$s%3$s has attacked %4$s.
+4EECE8	How long should the spy\nstay there?
+4EED08	The spy seems to have slipped in safely.
+4EED30	The captive %1$s has escaped%2$s
+4EED50	Who do you want to move%s
+4EED5C	There is no city to move to%s
+4EED70	Which city do you want to move to%s
+4EED84	Move all the goods as well%s
+4EED98	Go ahead with the move
+4EEDA0	Move the captives as well%s
+4EEDB4	Move%s
+4EEDC0	stolen
+4EEDCC	Everything arrived safely.
+4EEDE0	Bandits have stolen part of the goods%2$s
+4EEDF4	Most of the goods were stolen on the way%2$s
+4EEE10	All of the goods were stolen on the way%2$s
+4EEE28	There is no city to transport to%s
+4EEE3C	There is nothing to transport%s
+4EEE50	Which city do you want to transport to%s
+4EEE64	Who will lead the transport%s
+4EEE74	Go ahead with the transport
+4EEE80	joint army
+4EEE8C	's army
+4EEE90	's 
+4EEE98	The %2$s of %1$s\nseems to have joined the attack.
+4EEEB4	The %1$s of %2$s\nseems to have stayed away.
+4EEED4	 and his army 
+4EEEDC	came out to meet us.
+4EEEF0	stay inside the castle.
+4EEF04	's allied army
+4EEF3C	granary
+4EEF44	armory
+4EEF4C	a joint attack
+4EEF58	an invasion
+4EEF60	subverting an officer
+4EEF70	inciting a revolt
+4EEF80	rumors
+4EEF8C	arson
+4EEF98	a spy
+4EEFA0	a planted agent
+4EEFAC	Lord %s, please wait.\nI have a plan.
+4EEFD4	Lord %1$s, will you listen\nto the advice of %2$s?
+4EEFFC	Let me, %1$s, go to %2$s\nand ask for %4$s on %3$s.
+4EF024	Before we attack %1$s,\nlet us try this on %2$s: %3$s.
+4EF04C	Before we attack %1$s,\nlet us try %2$s there.
+4EF070	Let us try this in %1$s\non the %2$s: %3$s.
+4EF08C	First, let us send %2$s to %1$s\nand find out what goes on there.
+4EF0B8	Let me, %1$s, go to %3$s\nas %2$s.
+4EF0DC	Do you accept the plan of %s?
+4EF0F4	Will you wait for the result?
+4EF108	There is no city to make war on%s
+4EF11C	There are no troops%s
+4EF124	Which city will you attack?
+4EF140	This is a fight between other rulers.
+4EF154	There is no officer to send as reinforcement.
+4EF17C	Will you send reinforcements?
+4EF194	10 officers
+4EF1A4	5 units
+4EF1AC	%2$s are already fighting\nin the war for %1$s.\nNo more reinforcements can be sent%3$s
+4EF1F4	take along
+4EF200	take along
+4EF20C	take along
+4EF218	take along
+4EF224	Will you send reinforcements?
+4EF23C	Attack?
+4EF24C	The troops in %1$s now number %2$u00%3$s
+4EF264	Who will draft the troops%s
+4EF270	How many hundred men\ndo you want to draft?
+4EF284	Who will train the troops%s
+4EF290	For how many months%s
+4EF2A0	Go ahead with the training
+4EF2A8	The technology is not good enough.
+4EF2BC	Who will do the building%s
+4EF2CC	Which weapon do you want to build%s
+4EF2E0	No more can be built.
+4EF2F8	You do not have enough gold.
+4EF308	How many do you want\nto build: %1$s%2$s
+4EF320	With our technology, this takes\n%u gold and %d months.
+4EF34C	Who will you send?
+4EF364	Call off sending %1$s%2$s
+4EF380	No officer can deploy
+4EF394	a joint army
+4EF3A0	reinforcements
+4EF3B4	take along
+4EF3C0	transport
+4EF3C8	give
+4EF3D0	Per officer: 
+4EF3DC	: how much do\nyou want to 
+4EF3E8	?
+4EF3F4	Send %1$s as promised%2$s
+4EF408	Will you break your promise?
+4EF420	Which city will send %1$s%2$s
+4EF43C	Send %1$s%2$s
+4EF448	, %1$s, one of our delegated cities,\nhas attacked %2$s.
+4EF46C	Send %1$s from your other cities%2$s
+4EF480	Which city will send %1$s%2$s
+4EF49C	Send %1$s%2$s
+4EF4AC	Will you call off the reinforcements?
+4EF4CC	Send %1$s%2$s
+4EF4DC	Will you give up asking for reinforcements?
+4EF4F8	Who will you ask for %1$s%2$s
+4EF514	Ask %s.
+4EF51C	Envoy: 
+4EF524	, it seems that %1$s\nhas been attacked by %2$s.\nSend %3$s%4$s
+4EF550	Which city will send %1$s%2$s
+4EF56C	Send %1$s%2$s
+4EF578	, the army of %2$s from %1$s\nhas attacked %3$s!
+4EF5A0	Will you march out to meet them?
+4EF5B4	take along
+4EF5C0	take along
+4EF5D4	so no troops can be drafted.
+4EF5E4	is running short.
+4EF5F0	You have already drafted this month,\n
+4EF5FC	The gold 
+4EF604	The food 
+4EF60C	There would be more soldiers than people,\n
+4EF62C	There are too few people,\n
+4EF644	There are no troops%s
+4EF64C	Already being built: %s 
+4EF65C	 
+4EF68C	Do you want to give it?
+4EF69C	The loyalty of %1$s is now %2$d%3$s
+4EF6B0	The loyalty of all of them has risen.
+4EF6D0	It had no effect.
+4EF6E8	Go ahead with the search
+4EF6F0	Who will do the search%s
+4EF6FC	No officer can be recruited%s
+4EF710	Officers of which city?
+4EF728	Who do you want to recruit%s
+4EF734	Recruit %s.
+4EF73C	Who will do the recruiting%s
+4EF748	There is no gold%s
+4EF750	There are no items%s
+4EF760	Which one will you give?
+4EF76C	Give away this item: %1$s?
+4EF77C	Gold
+4EF788	Item
+4EF794	There is no officer\nto reward%s
+4EF7B0	Who will you give it to?
+4EF7B8	What will you give?
+4EF7C0	There is not enough food.
+4EF7D4	Who will give the alms%s
+4EF7E4	How much food will\nyou give%s
+4EF7F8	Go ahead with the alms
+4EF800	Public loyalty in %1$s is now %2$d%3$s
+4EF818	Lord %1$s, %2$s has gone\nover to %3$s.
+4EF83C	%2$s, held captive in %1$s,\nhas been set free%3$s
+4EF858	Will you take gold along?
+4EF870	take along
+4EF87C	Go ahead with the recruiting
+4EF894	Firm
+4EF89C	Pleading
+4EF8A4	Polite
+4EF8AC	Charming
+4EF8B4	What attitude will you take?
+4EF8D4	Envoy: 
+4EF8DC	Go ahead with the recruiting
+4EF8E4	Go ahead with the recruiting?
+4EF8F4	You do not have enough gold.
+4EF904	Gold
+4EF924	You cannot send aid%s
+4EF938	Will you add terms?
+4EF94C	Go ahead with the talks
+4EF954	Envoy: 
+4EF95C	How many years will\nthe alliance last%s
+4EF970	Who will you ally with?
+4EF99C	ruler allied with you
+4EF9B4	ruler to send a gift to
+4EF9C4	ruler to demand surrender from
+4EF9D8	ruler to ally with
+4EF9E8	ruler for a joint attack
+4EF9FC	There is no %1$s%2$s
+4EFA04	You have promised %1$s to attack\n%2$s together. Call it off%3$s
+4EFA40	There is no city for a joint attack%s
+4EFA58	Which city will you attack together?
+4EFA74	There is no ruler for a joint attack%s
+4EFA8C	Who will you ask?
+4EFAA0	You have nothing to give%s
+4EFAB0	Who will you send a gift to%s
+4EFAC0	Who will you ask to surrender?
+4EFAD8	Go ahead with the talks
+4EFAE4	Alliance broken
+4EFAF0	Which ruler?
+4EFB00	The alliance with %1$s has been broken%3$s
+4EFB0C	Whose return will you ask for?
+4EFB24	Will you ask for the return of %s?
+4EFB3C	Who will you give in exchange%s
+4EFB48	In exchange for %s.
+4EFB58	There is no gold%s
+4EFB60	pay
+4EFB68	The enemy holds none of your officers%s
+4EFB80	Who will you ask?
+4EFB94	Which tribe will you ask%s
+4EFBA8	There is no city for them to invade%s
+4EFBBC	Where should they invade%s
+4EFBCC	Your ruler is at war.\nDiplomacy is not possible%s
+4EFBE8	 has dropped.
+4EFBF8	loyalty
+4EFC34	Your officers' %s%s
+4EFC40	Public %s%s
+4EFC48	Troop morale%s
+4EFC54	, %s has broken the alliance!\nNever trust such a person again!
+4EFCA0	These terms cannot be offered%s
+4EFCC4	give
+4EFCCC	ask for
+4EFCD4	Which item%s
+4EFCE8	Which terms%s
+4EFCF8	What will you give?
+4EFD08	What will you ask for?
+4EFD1C	These are the terms.
+4EFD28	Who will be the envoy%s
+4EFD38	%s, these are the terms.
+4EFD48	other
+4EFD54	new
+4EFD5C	%1$s, offer %2$s terms%3$s
+4EFD70	Will you give up the talks?
+# merchant
+4EFDC4	Food
+4EFDCC	Food
+4EFDD4	Crossbows
+4EFDD8	Str. Crossbows
+4EFDE0	Horses
+4EFDE8	sell
+4EFDF0	buy
+4EFDF8	buy
+4EFE04	sell
+4EFE0C	Who will do the trading?
+4EFE28	This month
+4EFE30	trade
+4EFE3C	You cannot %2$s any more %1$L\nthis month%3$s
+4EFE60	%1$s: how much do\nyou want to %2$s?
+4EFE78	I am not selling any food this month%3$s
+4EFE90	You do not have enough food.
+4EFEA4	No more food can be sold.
+4EFEC0	Do you want to sell food?
+4EFED4	You now have %1$u gold and %2$u food%3$s
+4EFEE8	You have no food to sell this month%3$s
+4EFF00	You do not have enough gold.
+4EFF10	No more food can be bought.
+4EFF2C	Do you want to buy food?
+4EFF40	You now have %1$u gold and %2$u food%3$s
+4EFF54	I am not trading weapons this month%3$s
+4EFF6C	Which one do you want to buy?
+4EFF84	You do not have enough gold.
+4EFF94	No more can be bought.
+4EFFA8	Do you want to buy weapons?
+4EFFBC	%1$s: you now have %2$u%3$s
+4EFFCC	I am not trading horses this month%3$s
+4EFFE4	You do not have enough gold.
+4EFFF4	No more horses can be bought.
+4F0010	Do you want to buy horses?
+4F0024	You now have %1$u horses%2$s
+# schemes
+4F00A4	I have studied the streets of %1$s.\nThe %3$L of %2$s has risen by %4$d%5$s
+4F00F0	Granary
+4F00F8	Armory
+4F0100	Both
+4F0108	Farming
+4F0114	Flood Control
+4F0120	Commerce
+4F012C	Technology
+4F0138	There is no city to use a scheme on%s
+4F0154	\nIt seems that %1$s was\na planted agent of %2$s.
+4F0184	\nIt seems that %1$s\nwas here as a planted agent.
+4F01B8	There is no officer you can trust\nenough to plant as an agent.
+4F01EC	%1$s will be planted in %2$s.
+4F0204	Spreading rumors in %1$s%2$s
+4F0218	In %1$s, evil rumors about\n%2$s are going around%3$s..
+4F0240	Officers
+4F024C	People
+4F0258	Setting fire to %1$s%2$s
+4F026C	Flames are rising over %s!
+4F02A0	Found the development plans of %1$s%2$s\nThe farming of %3$s has risen by %4$d%5$s
+4F02D8	A spy got hold of the canal plans of %1$s%2$s\nThe flood control of %3$s has risen by %4$d%5$s
+4F0310	Got hold of the books of a merchant of %1$s%2$s\nThe commerce of %3$s has risen by %4$d%5$s
+4F0348	Won over one of the best craftsmen of %1$s%2$s\nThe technology of %3$s has risen by %4$d%5$s
+4F0380	Spying on %1$s: %2$s.
+4F03A8	Even if we got hold of it, the %2$L of %1$s\nwould be of no use to our city.
+4F03EC	It turns out that the %2$L of %1$s\nis behind that of our own city%3$s
+4F04FC	%1$s has received an item: %2$s.
+4F0518	health has recovered
+4F0524	%1$s: %2$s%3$s
+4F0530	Everyone's %1$s%2$s
+4F0540	%1$s has learned a skill: %2$s.
+4F055C	The lifespan of %s has grown.
+4F0574	The technology of %s has improved.
+4F0594	Visit
+4F059C	You have already made a visit this month.
+4F05BC	No officer is able to do this%s
+4F05D0	There is no one to visit%s
+4F05E8	%2$s %1$s%3$s
+4F05F4	%1$s whom%2$s
+4F05FC	Who will be the envoy%s
+4F060C	I have nothing\nto say.
+4F2870	You will rest.
+4F287C	Your ruler is in a prolonged battle.
+4F2894	The capital, %s, is in a prolonged battle.
+4E3444	Fucheng
+4E7F80	Bing
+4E7FA0	Yan
+4E9654	Xiang and Ying Rivers
+4EC8D0	Forecast
+4ECAE8	Unclaimed\n
+4ECAF8	Ruler: %s\n
+4ECB08	Prefect: %s\n
+4ECB18	Population %6u00\nFarming %3u  Commerce %3u\nFlood Ctrl %3u  Tech. %3u
+4ECB4C	Wandering: %1$s\n
+4ECB60	Gold %5u{T14}Troops %5u\nFood %5u{T14}Officers %3u
+4ECB90	military
+4ECB98	production
+4ECBA0	{ESC}CFDelegated: %s
+4E432C	This will cost 100 gold.\n%s
+4E8ED4	, the task done,
+4E8EE4	, never taken into service,
+4E956C	Lord %1$s, %3$s, the Prefect of %2$s,\nhas risen against us and declared independence%4$s
+4E95A4	A rebellion broke out in %2$s, held by %1$s.\n%3$s is now an independent ruler%4$s
+4E95DC	The people are rising up all over the land.
+4EAE58	Delegate all cities
+4EAE60	Take back all cities
+4EAE68	City by city
+4E22FC	Portrait
+4E23B0	Swap Portrait
+# army window: narrow columns
+4E4BDC	Commander
+4E4BE4	Deputy
+4E4BEC	Deputy
+4E4BF4	Men
+4E4BFC	Type
+4E4C04	Troops
+4E4C0C	Horses
+4E4C14	Xbow
+4E4C18	Strong
+4E4C20	Repeat
+4E4C28	Left
+4E4BD0	Inf.
+# battle header
+4E3C1C	%-3d
+4E3C24	{M}%d 
+4E3C2C	%2d
+4E3C38	Atk.
+4E3C3C	Def.
+4E3C40	Men
+4E3C44	Food
+4E3C48	Gold
+4E3C4C	%s
+4E3C54	%s
+# unit window in battle
+4E55B0	%s
+4E55B8	Men: %d
+4E55C0	Type: %s
+4E55C8	Training: %d
+4E55D4	Morale: %d
+4E55DC	Dep.
+4E55E4	Cdr.
+4E55EC	Food unit
+4E2714	{ESC}B5 {M}%2$d %1$d   %3$s to %4$s: %5$s {ESC}B0
+4E2738	{ESC}B5for %1d year {ESC}B0
+4E2748	{ESC}B5- Hostility of %s: %d {ESC}B0
+4E275C	Strategist
+4E2764	Attendant
+4E2788	Prefect: %s
+4E2790	Emperor
+4E2798	Ruler
+4E27A8	Emperor
+4E27B0	Ruler
+4E27C0	Envoy of %1$s: %2$s
+4E27CC	{ESC}B5 Offer: %4d gold, %4d food {ESC}B0
+4E281C	Gold%11u{ESC}B0
+4E276C	%2$s 
+4E2780	%s: 
+4E27A0	%s %s
+4E27B8	%s %s
+4E2778	%s
+4EAC3C	%s
+4EAC44	%s
+4EAC4C	{ESC}CD%s {ESC}CF%ld vs %ld {ESC}CB%s{ESC}CF
+4EB5E8	Set the color palette to 256 colors under\n[Display Properties] - [Display Settings],\nthen start the game again.
+4EC468	system
+4EC474	game
+4EC47C	ending
+4EC48C	user
+4EC498	save
+4EC4A0	Insert the %2$s disk in drive %1$s
+4EC4C8	There is no disk in the drive
+4EC4E4	This is the wrong disk
+4EDBEC	 and 

@@ -1,0 +1,11 @@
+LIBRARY ddraw.dll
+EXPORTS
+  DirectDrawCreate=my_DirectDrawCreate@12
+  DirectDrawCreateEx=my_DirectDrawCreateEx@16
+  DirectDrawCreateClipper=my_DirectDrawCreateClipper@12
+  DirectDrawEnumerateA=my_DirectDrawEnumerateA@8
+  DirectDrawEnumerateW=my_DirectDrawEnumerateW@8
+  DirectDrawEnumerateExA=my_DirectDrawEnumerateExA@12
+  DirectDrawEnumerateExW=my_DirectDrawEnumerateExW@12
+  DllGetClassObject=my_DllGetClassObject@12
+  DllCanUnloadNow=my_DllCanUnloadNow@0

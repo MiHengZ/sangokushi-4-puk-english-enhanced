@@ -1,0 +1,237 @@
+Commands	軍事	Military	Military	RTK6	command icon
+Commands	人事	Personnel	Personnel	RTK6	command icon
+Commands	外交	Diplomacy	Diplomacy	RTK6	command icon
+Commands	内政	Domestic	Domestic	RTK6	command icon
+Commands	商人	Merchant	Merchant	RTK6	command icon
+Commands	計略	Schemes	Schemes	RTK6	command icon
+Commands	助言	Advice	Advice	RTK6	command icon
+Commands	休養	Rest	Rest	new	ends the turn for your orders; the ruler rests
+Commands	情報	Info	Info	RTK6	command icon
+Commands	機能	System	System	new	command icon with a computer; save, load, sound
+Commands	委任	Delegate	Delegate	RTK6	hand a city or unit to the computer
+Commands	本国	Capital	Capital	new	jumps to the ruler's own city; not the same as 帝都
+Commands	属領	Territories	Territories	RTK6	jumps to another of your cities
+Commands	終了	End Turn	End	new	battle; ends the turn
+Interface	終了	Quit	Quit	new	System menu; ends the game
+Commands	評定	Council	Council	RTK6	
+Military	移動	Move	Move	RTK6	
+Military	輸送	Transport	Transport	new	
+Military	戦争	War	War	new	attack another city
+Military	徴兵	Draft	Draft	RTK6	
+Military	訓練	Train	Train	Koei	as a value: Training
+Military	製造	Build	Build	new	make weapons
+Military	密偵	Spy	Spy	new	
+Military	出陣	Deploy	Deploy	new	
+Military	迎撃	Intercept	Intercept	RTK6	
+Military	援軍	Reinforcements	Reinf.	RTK6	
+Military	共同軍	Joint Army	Joint	RTK6	
+Personnel	登用	Recruit	Recruit	RTK6	
+Personnel	褒美	Reward	Reward	Koei	
+Personnel	施し	Give Alms	Alms	new	gives food to the people
+Ruler	任命	Appoint	Appoint	RTK6	gives an officer a post
+Ruler	処分	Discipline	Discipline	new	relieve, dismiss or confiscate
+Personnel	捜索	Search	Search	Koei	
+Personnel	噂	Gossip	Gossip	new	command caption; what people say; to be checked in game
+Ruler	命名	Name Rank	Rank	new	gives a general a custom title ("... General"); short form changed at your request
+Personnel	解任	Relieve	Relieve	new	remove from office
+Personnel	解雇	Dismiss	Dismiss	new	send away
+Personnel	没収	Confiscate	Confiscate	new	take an item back
+Personnel	担当官	Officer in Charge	In Charge	new	runs a development field
+Diplomacy	同盟	Alliance	Alliance	RTK6	
+Diplomacy	共同	Joint Attack	Joint	RTK6	
+Diplomacy	進物	Gift	Gift	RTK6	
+Diplomacy	破棄	Break Alliance	Break	RTK6	
+Diplomacy	勧告	Demand Surrender	Demand	RTK6	
+Diplomacy	要請	Request Invasion	Request	new	ask a tribe to attack someone
+Diplomacy	捕虜	Captives	Captives	RTK6	as a command: exchange captives
+Diplomacy	援助	Aid	Aid	new	
+Diplomacy	敵対心	Hostility	Hostility	RTK6	
+Diplomacy	使者	Envoy	Envoy	RTK6	
+Diplomacy	承諾	Accept	Accept	RTK6	
+Diplomacy	拒否	Refuse	Refuse	RTK6	
+Diplomacy	条件	Terms	Terms	new	RTK6 "Conditions"; here always the terms of a deal
+Diplomacy	強硬	Firm	Firm	new	envoy's attitude
+Diplomacy	懇願	Pleading	Plead	new	envoy's attitude
+Diplomacy	丁寧	Polite	Polite	new	envoy's attitude
+Diplomacy	魅惑	Charming	Charm	new	envoy's attitude
+Merchant	米売	Sell Food	Sell Food	new	food is sold and bought as rice (米)
+Merchant	米買	Buy Food	Buy Food	new	
+Merchant	武器	Weapons	Weapons	new	
+Merchant	軍馬	Horses	Horses	new	
+Schemes	埋伏	Plant Agent	Agent	new	埋伏の毒 = Hidden Poison: an officer joins the enemy as a false defector
+Schemes	埋伏の毒	Hidden Poison	Hidden Poison	new	full name in the story text
+Schemes	駆虎	Incite Revolt	Incite	new	駆虎呑狼; urges an enemy prefect to rebel (my first note was wrong). WoF: Rebel. Waiting for your choice
+Schemes	作敵	Subvert Officer	Subvert	new	敵中作敵; an enemy officer secretly promises to change sides in battle (my first note was wrong). WoF: Bribe
+Schemes	流言	Rumor	Rumor	Koei	
+Schemes	焼討	Arson	Arson	new	burn the enemy's stores
+Schemes	諜報	Espionage	Espionage	RTK6	steal development know-how
+Schemes	訪問	Visit	Visit	new	visit a sage in the city
+Ruler	放浪	Wander	Wander	new	give up the city and roam
+Schemes	旗揚	Raise Banner	Raise Army	new	a wandering ruler takes an empty city
+Officer	武将	Officer	Officer	RTK6	
+Officer	新武将	New Officer	New Officer	new	created officer
+Officer	新君主	New Ruler	New Ruler	new	created ruler
+Officer	統率	Leadership	LDR	RTK6	WoF calls it LEAD
+Officer	武力	Strength	STR	RTK6	WoF: POWER
+Officer	知力	Intelligence	INT	RTK6	
+Officer	政治	Politics	POL	RTK6	
+Officer	魅力	Charisma	CHR	RTK6	
+Officer	忠誠	Loyalty	LOY	RTK6	
+Officer	年齢	Age	Age	RTK6	
+Officer	身分	Status	Status	RTK6	
+Officer	所在	Location	Loc.	RTK6	
+Officer	健康	Health	Health	RTK6	
+Officer	体力	Stamina	Stamina	RTK6	health in duels
+Officer	行動	Action	Act.	RTK6	
+Officer	仕官	Service	Svc	RTK6	time in service
+Officer	相性	Compatibility	Compat.	RTK6	
+Officer	義理	Duty	Duty	RTK6	
+Officer	野望	Ambition	Ambition	RTK6	
+Officer	勇猛	Bravery	Bravery	RTK6	
+Officer	冷静	Composure	Composure	RTK6	
+Officer	寿命	Lifespan	Lifespan	RTK6	
+Officer	血縁	Relatives	Relatives	RTK6	
+Officer	義勇兵	Volunteers	Volunteers	new	
+Officer	良好	Good	Good	RTK6	health
+Officer	不調	Unwell	Unwell	new	health
+Officer	重体	Critical	Critical	RTK6	health
+Status	君主	Ruler	Ruler	RTK6	
+Status	太守	Prefect	Prefect	RTK6	governs a city; WoF: Governor
+Status	軍師	Strategist	Strategist	RTK6	
+Status	侍中	Palace Attendant	Attendant	new	de Crespigny's translation; WoF: Civil Officer
+Status	将軍	General	General	RTK6	
+Status	一般	Officer	Officer	RTK6	
+Status	在野	Free Officer	Free	RTK6	
+Status	未発	Undiscovered	Undisc.	RTK6	
+Status	待機	Standby	Standby	RTK6	
+Status	現役	Active	Active	RTK6	
+Status	皇帝	Emperor	Emperor	RTK6	
+City	都市	City	City	RTK6	
+City	地方	Province	Province	new	
+City	人口	Population	Pop.	RTK6	
+City	民忠誠度	Public Loyalty	Pub. LOY	new	
+City	開発	Farming	Farming	RTK6	
+City	治水	Flood Control	Flood Ctrl	new	WoF: DAM
+City	商業	Commerce	Commerce	RTK6	WoF: ECONOMY
+City	技術	Technology	Tech	new	
+City	残資金	Funds Left	Funds	new	investment panel
+City	金	Gold	Gold	RTK6	
+City	兵糧	Food	Food	RTK6	
+City	兵士	Troops	Troops	RTK6	
+City	士気	Morale	Morale	RTK6	
+City	訓練度	Training	Training	new	
+City	空白地	Unclaimed	Unclaimed	new	city without a ruler
+City	直轄	Direct Rule	Direct	new	opposite of delegated
+City	収支	Balance	Balance	new	income and spending
+Weapons	弩	Crossbow	Crossbow	new	three grades: Crossbow, Strong Crossbow, Repeating Crossbow
+Weapons	強弩	Strong Crossbow	Str. Xbow	new	
+Weapons	連弩	Repeating Crossbow	Rep. Xbow	new	
+Weapons	発石車	Catapult	Catapult	Koei	
+Weapons	衝車	Battering Ram	Ram	Koei	
+Troops	歩兵	Infantry	Inf.	RTK6	
+Troops	騎兵	Cavalry	Cav.	RTK6	
+Troops	弓兵	Archers	Archers	new	
+Troops	弩兵	Crossbowmen	Xbowmen	new	
+Troops	海戦	Naval Battle	Naval	new	
+Battle	弓矢	Arrows	Arrows	RTK6	
+Battle	火矢	Fire Arrows	Fire Arr.	RTK6	
+Battle	通常	Normal Attack	Normal	new	
+Battle	一斉	All-Out Attack	All-Out	RTK6	several units together
+Battle	突撃	Charge	Charge	RTK6	
+Battle	一騎	Duel	Duel	RTK6	
+Battle	火計	Fire Attack	Fire	RTK6	
+Battle	混乱	Confuse	Confuse	RTK6	as a state: Confused
+Battle	天変	Change Weather	Weather	new	天候変化
+Battle	風変	Change Wind	Wind	new	風向き変化
+Battle	連環	Chain Ships	Chain	new	ties enemy ships together
+Battle	落石	Rockslide	Rocks	RTK6	
+Battle	落雷	Lightning	Lightning	Koei	
+Battle	同討	Friendly Fire	Infight	new	同士討ち: enemy units attack each other
+Battle	虚報	False Report	False Rpt	new	RTK6 "Bluff" was a duel move
+Battle	罵声	Jeer	Jeer	new	lowers morale
+Battle	修復	Repair	Repair	new	gates
+Battle	投石	Throw Stones	Stones	new	
+Battle	門壊	Break Gate	Gate	new	
+Battle	罠	Detect Traps	Traps	RTK6	the attacker finds the defender's traps
+Battle	落し穴	Pitfall	Pitfall	RTK6	
+Battle	消火	Put Out Fire	Douse	new	on burning ships
+Battle	寝返	Turncoat	Turncoat	new	makes an enemy officer change sides, including your planted and subverted ones
+Battle	勧告	Demand Surrender	Demand	RTK6	
+Battle	停戦	Truce	Truce	new	
+Battle	開城	Yield Castle	Yield	new	offer to hand over the castle
+Battle	和議	Peace Talks	Peace	new	
+Battle	退却	Retreat	Retreat	RTK6	
+Battle	総大将	Commander-in-Chief	Commander	new	
+Battle	大将	Commander	Cmdr	RTK6	
+Battle	副将	Deputy	Deputy	RTK6	
+Battle	長期戦	Prolonged Battle	Prolonged	new	battle carries on into the next month
+Battle	決戦	Decisive Battle	Decisive	new	
+Battle	部隊	Unit	Unit	RTK6	
+Duel	一騎討ち	Duel	Duel	RTK6	
+Duel	一騎討ちモード	Duel Mode	Duel Mode	new	Power Up Kit
+Duel	個人戦	Individual Match	Individual	new	
+Duel	団体戦	Team Match	Team	new	先鋒, 次鋒, 中堅, 副将, 大将 = First to Fifth Fighter
+Duel	トーナメント	Tournament	Tourn.	new	
+Duel	準決勝	Semifinal	Semifinal	new	
+Duel	決勝	Final	Final	new	
+Event	洪水	Flood	Flood	RTK6	
+Event	台風	Typhoon	Typhoon	RTK6	
+Event	豊作	Good Harvest	Harvest+	RTK6	
+Event	凶作	Poor Harvest	Harvest-	RTK6	
+Event	イナゴ	Locusts	Locusts	RTK6	
+Event	疫病	Plague	Plague	RTK6	
+Event	反乱	Revolt	Revolt	new	by the people
+Event	謀反	Rebellion	Rebellion	new	by an officer
+Event	山賊	Bandits	Bandits	new	
+Event	黄巾賊の残党	Yellow Turban Remnants	Yellow Turbans	new	
+Season	春	Spring	Spr	new	painted into the season pictures
+Season	夏	Summer	Sum	new	
+Season	秋	Autumn	Aut	new	
+Season	冬	Winter	Win	new	
+Mode	史実モード	Historical Mode	Historical	RTK6	
+Mode	仮想モード	Fictional Mode	Fictional	RTK6	
+Mode	初級	Beginner	Beginner	new	
+Mode	上級	Advanced	Advanced	new	
+Mode	超級	Expert	Expert	new	
+Mode	水滸伝	Water Margin	Water Margin	new	bonus officers from Koei's Suikoden games
+Mode	信長	Nobunaga	Nobunaga	new	bonus officers from Nobunaga's Ambition
+Interface	決定	OK	OK	RTK6	WoF: ENTER
+Interface	中止	Cancel	Cancel	RTK6	
+Interface	確認	OK	OK	RTK6	
+Interface	地図	Map	Map	RTK6	button that closes the window and lets you pick on the map
+Interface	前頁	Previous	Prev	new	
+Interface	次頁	Next	Next	new	
+Interface	セーブ	Save	Save	RTK6	
+Interface	ロード	Load	Load	RTK6	
+Interface	音楽	Music	Music	new	music on/off
+Interface	サウンド	Sound	Sound	new	sound effects on/off
+Interface	マウス	Mouse	Mouse	new	mouse sensitivity
+Interface	ウェイト	Message Speed	Speed	new	how long messages stay on screen
+Interface	アイテム	Item	Item	RTK6	
+Interface	武将エディタ	Officer Editor	Officer Editor	new	Power Up Kit
+Interface	完	The End	The End	new	painted ending card
+Items	孫子の兵法書	Sunzi's Art of War	Art of War	Koei	
+Items	遁甲天書三巻	Dunjia Heavenly Scrolls	Dunjia	new	three scrolls
+Items	太平要術の書	Essential Arts of Peace	Arts of Peace	Koei	
+Items	太平清領道	Way of Great Peace	Great Peace	new	
+Items	青嚢書	Book of the Green Bag	Green Bag	Koei	Hua Tuo's medical book
+Items	孟徳新書	New Book of Mengde	Mengde	new	Cao Cao's military text
+Items	青釭の剣	Qinggang Sword	Qinggang	Koei	Cao Cao's sword
+Items	倚天の剣	Sword of Heaven	Yitian	Koei	
+Items	七星の剣	Seven Star Sword	Seven Star	Koei	
+Items	青龍偃月刀	Blue Dragon	Blue Dragon	Koei	Guan Yu's crescent blade
+Items	蛇矛	Serpent Spear	Serpent	Koei	
+Items	鉄脊蛇矛	Iron Serpent Spear	Iron Serpent	new	
+Items	方天画戟	Sky Piercer	Sky Piercer	Koei	Lu Bu's halberd
+Items	大斧	Great Axe	Great Axe	new	
+Items	古錠刀	Ancient Ingot Blade	Ingot Blade	new	
+Items	双鉄戟	Twin Iron Halberds	Twin Halberds	Koei	
+Items	三尖刀	Three-Point Blade	Three-Point	Koei	
+Items	雌雄一対の剣	Twin Swords	Twin Swords	Koei	Liu Bei's
+Items	流星鎚	Meteor Hammer	Meteor	Koei	
+Items	鉄蒺藜骨朶	Iron Caltrop Mace	Caltrop Mace	new	Shamoke's weapon
+Items	赤兎馬	Red Hare	Red Hare	Koei	
+Items	的蘆	Dilu	Dilu	Koei	horse
+Items	爪黄飛電	Zhuahuang Feidian	Feidian	Koei	horse, "Gold-clawed Flying Lightning"
+Items	玉璽	Imperial Seal	Seal	RTK6	
+Interface	戦争	Watch Wars	Wars	new	System menu; show or skip other rulers' battles
